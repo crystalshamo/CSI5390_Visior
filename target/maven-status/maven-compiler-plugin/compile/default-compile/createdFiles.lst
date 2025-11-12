@@ -1,0 +1,12 @@
+vector/Picture.class
+vector/Rectangle.class
+vector/DrawObject.class
+vector/AddVisitor.class
+vector/DrawVisitor.class
+vector/ObjectStructure.class
+vector/DrawingStructureVisitor.class
+vector/Point.class
+vector/Window.class
+vector/Line.class
+vector/DeleteVistior.class
+vector/Shape.class
